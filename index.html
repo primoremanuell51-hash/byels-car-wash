@@ -397,8 +397,39 @@
     .footer-copy { font-size: 0.82rem; color: #777; }
 
     @media (max-width: 768px) {
-      header { flex-direction: column; gap: 15px; }
-      nav a { margin: 0 10px; }
+      header {
+        flex-direction: row;
+        align-items: center;
+        gap: 4px;
+        padding: 8px 8px 8px 14px;
+        background: #ffffff;
+        border-bottom: 1px solid #e6e6e6;
+      }
+      .logo {
+        flex: 0 0 auto;
+        font-size: 1rem;
+        color: #111;
+      }
+      nav {
+        flex: 1;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 0;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      nav::-webkit-scrollbar { display: none; }
+      nav a {
+        color: #1a1a1a;
+        margin: 0;
+        flex: 0 0 auto;
+        white-space: nowrap;
+        font-size: 0.84rem;
+        font-weight: 600;
+        padding: 8px 11px;
+      }
+      nav a:hover { color: var(--red); }
     }
   
     /* 3D Carousel */
